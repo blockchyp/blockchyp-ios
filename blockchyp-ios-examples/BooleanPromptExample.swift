@@ -4,9 +4,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]

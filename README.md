@@ -33,9 +33,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request[@"test"] = @YES;
@@ -62,9 +62,9 @@ The following snippet illustrates how to run a simple terminal transaction from 
 import BlockChyp
 
 let client = BlockChyp.init(
-  apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-  bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-  signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+  apiKey: "YOUR_API_KEY",
+  bearerToken: "YOUR_BEARER_TOKEN",
+  signingKey: "YOUR_SIGNING_KEY"
 )
 
 var request: [String:Any] = [:]
@@ -182,9 +182,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -213,9 +213,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -294,9 +294,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -325,9 +325,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -379,9 +379,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -408,9 +408,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -501,9 +501,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["transactionId"] = "<PREVIOUS TRANSACTION ID>"
@@ -529,9 +529,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -581,9 +581,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -609,9 +609,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -671,9 +671,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -699,9 +699,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -762,9 +762,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["transactionRef"] = "<LAST TRANSACTION REF>"
@@ -789,9 +789,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -880,9 +880,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -912,9 +912,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -984,9 +984,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -1013,9 +1013,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1063,9 +1063,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -1090,9 +1090,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1225,9 +1225,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["transactionRef"] = "<TX REF>"
@@ -1277,9 +1277,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1345,9 +1345,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["linkCode"] = "<PAYMENT LINK CODE>"
@@ -1372,9 +1372,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1414,9 +1414,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["linkCode"] = "<PAYMENT LINK CODE>"
@@ -1441,9 +1441,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1493,9 +1493,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["linkCode"] = "<PAYMENT LINK CODE>"
@@ -1520,9 +1520,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1567,9 +1567,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["transactionId"] = "<TRANSACTION ID>"
@@ -1596,9 +1596,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1644,9 +1644,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["amount"] = "100.00"
@@ -1674,9 +1674,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1739,9 +1739,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["maxResults"] = 250
@@ -1767,9 +1767,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1816,9 +1816,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["batchId"] = "<BATCH ID>"
@@ -1844,9 +1844,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -1931,9 +1931,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["maxResults"] = 10
@@ -1959,9 +1959,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2004,9 +2004,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2031,9 +2031,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2075,9 +2075,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2103,9 +2103,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2165,9 +2165,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2192,9 +2192,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2239,9 +2239,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2266,9 +2266,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2310,9 +2310,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -2338,9 +2338,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2413,9 +2413,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2442,9 +2442,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2503,9 +2503,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -2532,9 +2532,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2594,9 +2594,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -2641,9 +2641,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2729,9 +2729,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -2776,9 +2776,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2840,9 +2840,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -2869,9 +2869,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -2924,9 +2924,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -2956,9 +2956,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3023,9 +3023,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -3053,9 +3053,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3101,9 +3101,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client terminalsWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -3127,9 +3127,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3171,9 +3171,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalId"] = "<TERMINAL ID>"
@@ -3198,9 +3198,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3250,9 +3250,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -3278,9 +3278,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3321,9 +3321,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["terminalName"] = "Test Terminal"
@@ -3348,9 +3348,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3448,9 +3448,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -3484,9 +3484,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3535,9 +3535,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client tcTemplatesWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -3561,9 +3561,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3602,9 +3602,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["templateId"] = "<TEMPLATE ID>"
@@ -3629,9 +3629,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3679,9 +3679,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["alias"] = "HIPPA"
@@ -3708,9 +3708,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3756,9 +3756,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["templateId"] = "<TEMPLATE ID>"
@@ -3783,9 +3783,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3835,9 +3835,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["logEntryId"] = "<LOG ENTRY ID>"
@@ -3862,9 +3862,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -3907,9 +3907,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["logEntryId"] = "<ENTRY ID>"
@@ -3934,9 +3934,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4002,9 +4002,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -4031,9 +4031,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4081,9 +4081,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["token"] = "<TOKEN>"
@@ -4108,9 +4108,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4151,9 +4151,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["token"] = "<TOKEN>"
@@ -4179,9 +4179,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4225,9 +4225,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["token"] = "<TOKEN>"
@@ -4253,9 +4253,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4296,9 +4296,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["token"] = "<TOKEN>"
@@ -4325,9 +4325,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4370,9 +4370,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["token"] = "<TOKEN>"
@@ -4397,9 +4397,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4475,9 +4475,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   var customer: [String:Any] = [:]
@@ -4511,9 +4511,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4565,9 +4565,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["customerId"] = "<CUSTOMER ID>"
@@ -4593,9 +4593,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4639,9 +4639,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["query"] = "(123) 123-1234"
@@ -4667,9 +4667,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4710,9 +4710,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["customerId"] = "<CUSTOMER ID>"
@@ -4737,9 +4737,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4795,9 +4795,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client surveyQuestionsWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -4821,9 +4821,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4862,9 +4862,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["questionId"] = "<QUESTION ID>"
@@ -4889,9 +4889,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -4940,9 +4940,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["id"] = "<QUESTION ID>"
@@ -4971,9 +4971,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5017,9 +5017,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["questionId"] = "<QUESTION ID>"
@@ -5044,9 +5044,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5098,9 +5098,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["questionId"] = "<QUESTION ID>"
@@ -5125,9 +5125,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5207,9 +5207,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client mediaWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -5233,9 +5233,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5305,9 +5305,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["fileName"] = "aviato.png"
@@ -5335,9 +5335,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5387,9 +5387,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["uploadId"] = "<UPLOAD ID>"
@@ -5414,9 +5414,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5458,9 +5458,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["mediaId"] = "<MEDIA ASSET ID>"
@@ -5485,9 +5485,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5528,9 +5528,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["mediaId"] = "<MEDIA ASSET ID>"
@@ -5555,9 +5555,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5599,9 +5599,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client slideShowsWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -5625,9 +5625,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5669,9 +5669,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["slideShowId"] = "<SLIDE SHOW ID>"
@@ -5696,9 +5696,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5745,9 +5745,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["name"] = "Test Slide Show"
@@ -5778,9 +5778,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5826,9 +5826,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["slideShowId"] = "<SLIDE SHOW ID>"
@@ -5853,9 +5853,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -5904,9 +5904,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client terminalBrandingWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -5930,9 +5930,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6034,9 +6034,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["mediaId"] = "<MEDIA ID>"
@@ -6070,9 +6070,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6124,9 +6124,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["assetId"] = "<BRANDING ASSET ID>"
@@ -6151,9 +6151,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6270,9 +6270,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client merchantProfileWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -6296,9 +6296,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6343,9 +6343,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["test"] = true
@@ -6370,9 +6370,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6475,9 +6475,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["merchantId"] = "<MERCHANT ID>"
@@ -6511,9 +6511,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6562,9 +6562,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["merchantId"] = "<MERCHANT ID>"
@@ -6589,9 +6589,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6638,9 +6638,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["email"] = "Email address for the invite"
@@ -6665,9 +6665,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6711,9 +6711,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   var profile: [String:Any] = [:]
@@ -6741,9 +6741,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6789,9 +6789,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["dbaName"] = "DBA Name"
@@ -6817,9 +6817,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6860,9 +6860,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["merchantId"] = "<MERCHANT ID>"
@@ -6887,9 +6887,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -6965,9 +6965,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client pricingPolicyWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -6991,9 +6991,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7037,9 +7037,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client partnerStatementsWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7063,9 +7063,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7108,9 +7108,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client partnerStatementDetailWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7134,9 +7134,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7180,9 +7180,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client merchantInvoicesWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7206,9 +7206,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7253,9 +7253,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client merchantInvoiceDetailWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7279,9 +7279,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7322,9 +7322,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client partnerCommissionBreakdownWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7348,9 +7348,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7397,9 +7397,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
   request["merchantId"] = "<MERCHANT ID>"
@@ -7424,9 +7424,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7479,9 +7479,9 @@ int main (int argc, const char * argv[])
   NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
 
   BlockChyp *client = [[BlockChyp alloc]
-    initWithApiKey:@"SPBXTSDAQVFFX5MGQMUMIRINVI"
-    bearerToken:@"7BXBTBUPSL3BP7I6Z2CFU6H3WQ"
-    signingKey:@"bcae3708938cb8004ab1278e6c0fcd68f9d815e1c3c86228d028242b147af58e"];
+    initWithApiKey:@"YOUR_API_KEY"
+    bearerToken:@"YOUR_BEARER_TOKEN"
+    signingKey:@"YOUR_SIGNING_KEY"];
 
   NSMutableDictionary *request = [[NSMutableDictionary alloc] init];
     [client submitApplicationWithRequest:request handler:^(NSDictionary *request, NSDictionary *response, NSError *error) {
@@ -7505,9 +7505,9 @@ class ExampleClass {
 
   func example() {
     let client = BlockChyp.init(
-      apiKey: "ZN5WQGX5PN6BE2MF75CEAWRETM",
-      bearerToken: "SVVHJCYVFWJR2QKYKFWMZQVZL4",
-      signingKey: "7c1b9e4d1308e7bbe76a1920ddd9449ce50af2629f6bb70ed3c110365935970b"
+      apiKey: "YOUR_API_KEY",
+      bearerToken: "YOUR_BEARER_TOKEN",
+      signingKey: "YOUR_SIGNING_KEY"
     )
 
     var request: [String:Any] = [:]
@@ -7538,9 +7538,9 @@ shown in the example below.
 {
  "gatewayHost": "https://api.blockchyp.com",
  "testGatewayHost": "https://test.blockchyp.com",
- "apiKey": "PZZNEFK7HFULCB3HTLA7HRQDJU",
- "bearerToken": "QUJCHIKNXOMSPGQ4QLT2UJX5DI",
- "signingKey": "f88a72d8bc0965f193abc7006bbffa240663c10e4d1dc3ba2f81e0ca10d359f5"
+ "apiKey": "YOUR_API_KEY",
+ "bearerToken": "YOUR_BEARER_TOKEN",
+ "signingKey": "YOUR_SIGNING_KEY"
 }
 ```
 
